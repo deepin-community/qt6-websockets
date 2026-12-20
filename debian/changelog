@@ -1,3 +1,12 @@
+qt6-websockets (6.8.0-0deepin5) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-114366 (low) - QWebSocket: fix auth state not
+    being cleared   Upstream:
+    https://github.com/qt/qtwebsockets/commit/98249844fa4297b206620a98d3
+    69147d79910756
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 04:09:55 +0800
+
 qt6-websockets (6.8.0-0deepin4) unstable; urgency=medium
 
   * chore: Update version to 6.8.0-0deepin4
